@@ -1,0 +1,69 @@
+{
+  "snapshot": "2022",
+  "raw_sha256": "78d1df7d3b078be4c737af1d444db8ffd7faa9c5ad7f65632b426b1940fb539f",
+  "raw_rows": 4956,
+  "quality_rows": 923,
+  "excluded_quality_rows": 4033,
+  "duplicate_city_country_keys": 0,
+  "missing_or_nonpositive_by_field": {
+    "price_m2_c": 21,
+    "price_m2_o": 25,
+    "salary": 1
+  },
+  "rent_complete": 922,
+  "rent_buy_complete": 901,
+  "centre_outside_complete": 922,
+  "countries_plotted": 22,
+  "cities_in_country_chart": 578,
+  "buy_wider_p90p10": 22,
+  "buy_wider_p75p25": 19,
+  "cases": [
+    {
+      "rent_c": 1140.47,
+      "rent_o": 662.76,
+      "price_m2_c": 9144.73,
+      "price_m2_o": 5480.97,
+      "salary": 2868.8,
+      "city": "Tokyo",
+      "country": "Japan",
+      "id": "Japan|Tokyo",
+      "rent_burden": 39.754252649191294,
+      "rent_outside_burden": 23.10234244283324,
+      "purchase_multiple": 23.90737416341327,
+      "rent_reduction_pct": 41.887116715038545
+    },
+    {
+      "rent_c": 1969.12,
+      "rent_o": 1452.61,
+      "price_m2_c": 3498.0,
+      "price_m2_o": 2389.59,
+      "salary": 4819.49,
+      "city": "Chicago",
+      "country": "United States",
+      "id": "United States|Chicago",
+      "rent_burden": 40.85743512280345,
+      "rent_outside_burden": 30.140326051096693,
+      "purchase_multiple": 5.443522032414219,
+      "rent_reduction_pct": 26.230498903063292
+    }
+  ],
+  "canada": {
+    "country": "Canada",
+    "n": 41,
+    "rent_p10": 26.650445780512605,
+    "rent_p25": 33.04537739945005,
+    "rent_p50": 38.2689921698298,
+    "rent_p75": 41.85860742354012,
+    "rent_p90": 51.11103781816219,
+    "rent_spread": 1.9178305023151136,
+    "rent_iqr_ratio": 1.2667008434358733,
+    "buy_p10": 5.540251490795956,
+    "buy_p25": 7.435581972539119,
+    "buy_p50": 11.666684157029476,
+    "buy_p75": 15.852879479915273,
+    "buy_p90": 19.262749537693345,
+    "buy_spread": 3.4768727682659595,
+    "buy_iqr_ratio": 2.1320294145720777
+  },
+  "checks": "All M6 reproduction assertions passed."
+}
